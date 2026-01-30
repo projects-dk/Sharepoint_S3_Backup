@@ -1,0 +1,10 @@
+{
+  "backup_window_hours": 24,
+  "sites": [
+    {
+      "site_name": "SpecialistMD2",
+      "site_id": "specialistmdlcp.sharepoint.com,5cea9ecb-2954-4399-99f0-a8a066369706,9aa907ca-6c58-4323-a689-910f240080cd",
+      "libraries": ["Documents"]
+    }
+  ]
+}
